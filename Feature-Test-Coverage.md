@@ -9,3 +9,4 @@
 | Posts | A forum user creates a new thread | :white_check_mark: |
 | Posts | A forum user edits their post | :white_check_mark: |
 | Posts | A forum user cannot edit another user's post | :white_check_mark: |
+| Profile | A forum user views their profile | :white_check_mark: |
