@@ -1,3 +1,6 @@
+:white_check_mark: = Test exists
+:heavy_multiplication_x: = Test does not exist
+
 | Feature | Description | Status |
 |---------|-------------|--------|
 | Authentication | A new forum user creates an account | :white_check_mark: |
