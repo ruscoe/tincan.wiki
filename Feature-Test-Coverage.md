@@ -1,4 +1,5 @@
 :white_check_mark: = Test exists
+
 :heavy_multiplication_x: = Test does not exist
 
 | Feature | Description | Status |
