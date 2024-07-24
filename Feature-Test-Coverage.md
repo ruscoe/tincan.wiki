@@ -4,11 +4,11 @@
 
 | Feature | Description | Status |
 |---------|-------------|--------|
-| Authentication | A new forum user creates an account | :white_check_mark: |
-| Authentication | A new forum user cannot create an account with an existing username | :heavy_multiplication_x: |
-| Authentication | A new forum user cannot create an account with an existing email address | :heavy_multiplication_x: |
-| Authentication | An existing forum user logs into their account. | :white_check_mark: |
-| Authentication | An forum users cannot log in with incorrect credentials. | :heavy_multiplication_x: |
+| User | A new forum user creates an account | :white_check_mark: |
+| User | A new forum user cannot create an account with an existing username | :heavy_multiplication_x: |
+| User | A new forum user cannot create an account with an existing email address | :heavy_multiplication_x: |
+| User | An existing forum user logs into their account. | :white_check_mark: |
+| User | An forum users cannot log in with incorrect credentials. | :heavy_multiplication_x: |
 | Boards | A forum user views a board group | :white_check_mark: |
 | Boards | A forum user views a board group that doesn't exist | :heavy_multiplication_x: |
 | Boards | A forum user views a board | :white_check_mark: |
