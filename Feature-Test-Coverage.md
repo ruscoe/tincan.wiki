@@ -4,6 +4,32 @@
 
 | Feature | Description | Status |
 |---------|-------------|--------|
+| Admin | A non-admin user attempts to access the admin section | :white_check_mark: |
+| Admin | An admin user logs into their account. | :white_check_mark: |
+| Admin | An admin user edits a user's username. | :white_check_mark: |
+| Admin | An admin user edits a user's email address. | :white_check_mark: |
+| Admin | An admin user edits a user's password. | :white_check_mark: |
+| Admin | An admin user edits a user's role. | :white_check_mark: |
+| Admin | An admin user suspends a user. | :white_check_mark: |
+| Admin | An admin user cannot reuse an existing username. | :white_check_mark: |
+| Admin | An admin user cannot reuse an existing email address. | :white_check_mark: |
+| Admin | An admin user creates a new board group. | :white_check_mark: |
+| Admin | An admin user edits a board group. | :white_check_mark: |
+| Admin | An admin user deletes a board group and its boards | :white_check_mark: |
+| Admin | An admin user deletes a board group and moves its boards | :white_check_mark: |
+| Admin | An admin user cannot delete a board group that doesn't exist | :white_check_mark: |
+| Admin | An admin user creates a new board. | :white_check_mark: |
+| Admin | An admin user edits a board. | :white_check_mark: |
+| Admin | An admin user deletes a board and its threads | :white_check_mark: |
+| Admin | An admin user deletes a board and moves its threads | :white_check_mark: |
+| Admin | An admin user cannot delete a board that doesn't exist | :white_check_mark: |
+| Admin | An admin user edits a thread | :white_check_mark: |
+| Admin | An admin user deletes a thread | :white_check_mark: |
+| Admin | An admin user cannot delete a thread that doesn't exist | :white_check_mark: |
+| Admin | An admin user edits a user | :white_check_mark: |
+| Admin | An admin user deletes a user | :white_check_mark: |
+| Admin | An admin user cannot delete their own account | :white_check_mark: |
+| Admin | An admin user cannot delete a user that doesn't exist | :white_check_mark: |
 | User | A new forum user creates an account | :white_check_mark: |
 | User | A new forum user cannot create an account with an existing username | :heavy_multiplication_x: |
 | User | A new forum user cannot create an account with an existing email address | :heavy_multiplication_x: |
